@@ -1,0 +1,8 @@
+#!/bin/bash
+curl \
+  -o $1 "https://iiif-antenati.cultura.gov.it/iiif/2/$2/full/2500,/0/default.jpg"\
+  -H "User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:148.0) Gecko/20100101 Firefox/148.0"\
+  -H "Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"\
+  -H "Accept-Language: es-AR,en-US;q=0.9"\
+  -H "Accept-Encoding: gzip, deflate, br, zstd"\
+  -H "Referer: https://antenati.cultura.gov.it/"
